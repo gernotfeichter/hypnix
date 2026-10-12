@@ -21,6 +21,8 @@ Further, it comes with Hyprland, a dynamic tiling window manager with the goal o
 | `SUPER` + `<number>` | move to workspace number (numbered from 0 to 10) |
 | `SUPER` + `SHIFT` + `<number>` | move window to workspace number (numbered from 0 to 10) and switch to that workspace |
 | `SUPER` + `F` | floating mode - window can be placed anywhere |
+| `SUPER` + `D` | switch layout to dwindle (tiling, the default) |
+| `SUPER` + `O` | switch layout to monocle (one window filling the monitor) |
 | `SUPER` + `B` | toggle visibiliy of top bar (waybar) |
 | `SUPER` + `<left mouse button while moving mouse>` | move window with mouse |
 | `SUPER` + `<right mouse button while moving mouse>` | resize window with mouse |
@@ -58,7 +60,7 @@ To install packages, change system configuration or anything similar, the proced
 # drawbacks
 
 - Not extremely beginner friendly (especially when doing a lot of customizations), linux knowledge helpful, however, with the help of AI even a beginner could come extremely far these days.
-- Based on NixOS and therefore inheriting all strenghts and weaknesses thereof. Example: If your nixos build/config is broken and you want to repair stuff manually, you cannot ust edit a random file, download random software from third party places etc. Everything needs to go through the nixos build and you need to focus on getting that running cleanly again, which is oftentimes hard work and may require altering .nix source files etc. However, I see the benefits outweigh and have familiarized myself with the NixOS ecosystem enough that I could live on that platform since about three years without plans of swiching. 
+- Based on NixOS and therefore inheriting all strenghts and weaknesses thereof. Example: If your nixos build/config is broken and you want to repair stuff manually, you cannot ust edit a random file, download random software from third party places etc. Everything needs to go through the nixos build and you need to focus on getting that running cleanly again, which is oftentimes hard work and may require altering .nix source files etc. However, I see the benefits outweigh and have familiarized myself with the NixOS ecosystem enough that I could live on that platform since about three years without plans of swiching.
 
 # developer information
 
