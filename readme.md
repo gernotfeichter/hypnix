@@ -1,8 +1,6 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="img/hyphnix-logo-white.svg">
-    <img src="img/hyphnix-logo.svg" alt="hypnix logo" width="120">
-  </picture>
+  <img src="img/hyphnix-logo.svg#gh-light-mode-only" alt="hypnix logo" width="120">
+  <img src="img/hyphnix-logo-white.svg#gh-dark-mode-only" alt="hypnix logo" width="120">
 </p>
 
 First hyprland baked iso-installable linux distro (or pseudo-distro), since this is 100% nixos but with a different default config!
