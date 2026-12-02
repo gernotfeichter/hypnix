@@ -1,4 +1,6 @@
-<img src="img/hyphnix-logo.svg" alt="drawing" width="120"/>
+<p align="center">
+  <img src="img/hyphnix-logo.svg" alt="drawing" width="120"/>
+</p>
 
 First hyprland baked iso-installable linux distro (or pseudo-distro), since this is 100% nixos but with a different default config!
 
