@@ -21,6 +21,7 @@ Further, it comes with Hyprland, a dynamic tiling window manager with the goal o
 |---|---|
 | `SUPER` | open launcher (rofi) |
 | `SUPER` + `ENTER` | open terminal (kitty) |
+| `F4` or `ALT` + `F4` | close (kill) the active window |
 | `SUPER` + `<arrow key>` | shift focus to window on the left, right, up or down |
 | `SUPER` + `ALT` + `<arrow key>` | move window to the left, right, up or down |
 | `SUPER` + `<number>` | move to workspace number (numbered from 0 to 10) |
