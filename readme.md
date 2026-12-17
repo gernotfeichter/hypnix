@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="img/hyphnix-logo-white.svg">
-    <img src="img/hyphnix-logo.svg" alt="hypnix logo" width="120">
+    <source media="(prefers-color-scheme: dark)" srcset="img/hypnix-logo-white.svg">
+    <img src="img/hypnix-logo.svg" alt="hypnix logo" width="120">
   </picture>
 </p>
 
