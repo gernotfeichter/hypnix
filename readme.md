@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-First hyprland baked iso-installable linux distro (or pseudo-distro), since this is 100% nixos but with a different default config!
+First hyprland baked iso-installable linux distro, or pseudo-distro, since this is 100% nixos but with a different default config!
 
 A key feature of hypnix is the option of using an android device to handle operating-system level authentication, which means **"no more password typing"** - see [pills / guides](#pills--guides).
 
