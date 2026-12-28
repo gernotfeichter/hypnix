@@ -13,7 +13,7 @@ This guide explains how to configure `alp` (Android Linux PAM) for passwordless 
 
 The `alp` module handles authentication (PAM) for actions like `sudo`, `login`, and the display manager (`sddm`). 
 
-For this purpose, the `alp.nix` file (typically located at `hardware/<machine-name>/alp.nix`) is intended. Edit your `alp.nix` to enable `alp` and point the IP address to your android device (the android app "alp" displays this):
+For this purpose, the `alp.nix` file (typically located at `hardware/<machine-name>/alp.nix`) is the main config file. Edit your `alp.nix` to enable `alp` and point the IP address to your android device (the android app "alp" displays this):
 
 ```nix
 {
