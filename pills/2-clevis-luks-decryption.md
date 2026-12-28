@@ -6,7 +6,7 @@ This guide explains how to configure `clevis` together with the Android `tanga` 
 
 1. An android device running the [tanga](https://github.com/gernotfeichter/tanga) application (for Tang server support).
 2. You must have already configured LUKS encryption on your system. This is the case when you selected "Encrypt Disk" with a password during the installation.
-3. Your android device's IP address should ideally be static or assigned a fixed DHCP lease. Using the device Name may be another option, but afaik this feature is android version dependendent.
+3. Your android device's IP address should ideally be static or assigned a fixed DHCP lease. Using the device Name may be another option, but afaik this feature is android version dependent.
 4. Your android device is connected to the same network as your hypnix machine.
 
 ---
